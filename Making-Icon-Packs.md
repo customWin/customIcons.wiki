@@ -27,4 +27,4 @@ Save it as `cIManifest.json` on the directory you made with the icons.
 There is no compilation. You just need to zip the folder with Windows' Compress ZIP feature.  
 **Zip the folder itself, not the contents, or your file may face some problems.**
 
-#### You should have an icon pack ready to import to customIcons!
+**You should have an icon pack ready to import to customIcons!**
