@@ -37,6 +37,8 @@ Example code:
 ```json
 {
   "name": "My cool Windows 11 pack",
+  "description": "This is cool.",
+  "pack_author": "jbcarreon123",
   "maker": "jbcarreon123"
 }
 ```
