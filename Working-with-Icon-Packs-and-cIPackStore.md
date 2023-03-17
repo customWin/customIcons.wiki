@@ -51,4 +51,4 @@ There is no compilation. You just need to zip the folder with Windows' Compress 
 **You should have an icon pack ready to import to customIcons!**
 
 ## Publishing
-https://github.com/customIcon/cIPacks/blob/main/packs/README.md
+https://github.com/customIcon/cIPacks/blob/main/packFolder/README.md
